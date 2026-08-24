@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+*.swp
+
+# Local environment / credentials (if you add any DB config later)
+*.env
+config.local.*
